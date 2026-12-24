@@ -1,0 +1,17 @@
+{
+  "name": "삐삐네 육아휴직 정보북",
+  "short_name": "삐삐네 육휴",
+  "lang": "ko",
+  "start_url": "./",
+  "scope": "./",
+  "display": "browser",
+  "background_color": "#ffffff",
+  "theme_color": "#C93858",
+  "icons": [
+    {
+      "src": "apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}
